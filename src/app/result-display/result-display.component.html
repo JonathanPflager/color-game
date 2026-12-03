@@ -1,0 +1,10 @@
+<div class="result-display" [style.background-color]="color || '#FFFFFF'" [style.color]="textColor">
+  @if (result) {
+    <div class="name">{{ result }}</div>
+    @if (family && family !== result) {
+      <div class="family">a kind of {{ family }}</div>
+    }
+  } @else {
+    <span>Select colors and mix!</span>
+  }
+</div>

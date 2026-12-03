@@ -1,0 +1,14 @@
+<button
+  type="button"
+  class="color-square"
+  [class.selected]="isSelected"
+  [style.background-color]="color.hex"
+  [style.color]="textColor"
+  (click)="onClick()"
+  [attr.aria-pressed]="isSelected"
+  [attr.aria-label]="'Select ' + color.name + ' color'">
+  @if (isSelected) {
+    <span class="check" aria-hidden="true">✓</span>
+  }
+  {{ color.name }}
+</button>

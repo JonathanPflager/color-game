@@ -1,0 +1,15 @@
+.mix-button {
+  padding: clamp(6px, 1.8vh, 16px) clamp(24px, 6vw, 48px);
+  font-size: clamp(18px, min(4vh, 6vmin), 28px);
+  font-weight: bold;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mix-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

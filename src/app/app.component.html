@@ -1,0 +1,22 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+  <div class="board">
+    <div class="grid">
+      <app-color-square 
+        *ngFor="let color of colors" 
+        [color]="color" 
+        [isSelected]="isSelected(color)" 
+        (selected)="onColorSelected($event)">
+      </app-color-square>
+    </div>
+  </div>
+  <app-mix-button 
+    [disabled]="mixDisabled" 
+    (mix)="onMix()">
+  </app-mix-button>
+  <app-result-display 
+    [result]="mixedResult"
+    [family]="mixedFamily"
+    [color]="mixedColor">
+  </app-result-display>
+</div>

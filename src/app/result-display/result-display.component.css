@@ -1,0 +1,19 @@
+.result-display {
+  width: 100%;
+  height: clamp(56px, 13vh, 110px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(16px, min(4.5vh, 6vmin), 34px);
+  font-weight: bold;
+  border: 3px solid #000;
+  border-radius: 12px;
+  transition: background-color 0.4s ease;
+}
+
+.family {
+  font-size: clamp(12px, min(2.4vh, 3.5vmin), 20px);
+  font-weight: normal;
+  margin-top: 2px;
+}
